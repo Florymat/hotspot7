@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en" class="loading">
+<head>
+	 <title>Menghubungkan..</title>
+    <meta http-equiv="refresh" content="8; url=https://www.google.com.mx/">
+    
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   	
+	  <!-- popup -->
+		<script src="dist/sweetalert-dev.js"></script>
+		<link rel="stylesheet" href="css/sweetalertalog.css">
+		<!--.......................-->
+</head>
+<body onLoad="setTimeout('startClock()',100000);">
+<!--File inti Mikrotik Login-->  
+$(if chap-id)
+	<form name="sendin" action="$(link-login-only)" method="post">
+	  <input type="hidden" name="username" />
+		<input type="hidden" name="password" />
+		<input type="hidden" name="dst" value="$(link-orig)" />
+		<input type="hidden" name="popup" value="true" />
+	</form>
+	
+	<script type="text/javascript" src="/md5.js"></script>
+	<script type="text/javascript">
+/*
+	    function doLogin() {
+		document.sendin.username.value = document.login.username.value;
+		document.sendin.password.value = hexMD5('$(chap-id)' + document.login.password.value + '$(chap-challenge)');
+		document.sendin.submit();
+		return false;
+	    }*/
+	</script>
+$(endif)
+<!--File inti Mikrotik Login-->  
+<!--pop up-->
+			<script>
+			sweetAlert({
+			title: "A V I S O",
+			text: "	Estimado cliente: se le avisa que su servicio será suspendido en las próximas horas por no tener al corriente su cuota, contactenos para cualquier aclaración. Si éste aviso le sale por error notificanos para corregirlo",
+			html: true,
+			allowOutsideClick: true,
+			type: "info",
+			showCancelButton: false,
+			closeOnConfirm: false,
+			showLoaderOnConfirm: true
+			}, function () {
+				setTimeout(function (){
+				window.location.href = 'https://www.google.com.mx/';
+				},1000);
+			});
+			</script>
+<!--pop up-->
+			
+<!--<div id="wrap">
+    <div class="navbar navbar-inverse navbar-static-top" role="navigation">
+        <div class="container">
+           <div class="navbar-header">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+					<a class="navbar-brand" href="#">
+					</a>
+            </div>
+            <div class="collapse navbar-collapse">
+                <ul class="nav navbar-nav navbar-right">
+                    <li align="center"><a href="login">LOGIN</a></li>
+                    <li align="center"><a href="status">STATUS</a></li>
+                    <li align="center"><a href="logout?erase-cookie=true">LOGOUT</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="bottom-menu">
+        <div class="container">
+            <div class="row">
+                <div class="col-xs-10 textlogo">
+                    <h1>ANNUR HOTSPOT</h1>
+                </div>
+            </div>
+        </div>
+    </div>
+<div id="footer">
+    <div class="container">
+        <p class="text-muted">Created by <a href="http://twitter.com/kangfakih">Fakih</a></p>
+    </div>
+</div>-->
+
+
+<script language="JavaScript">
+    function startClock() {
+        $(ifpopup == 'true')
+        open('$(link-status)', 'hotspot_status', 'toolbar=0,location=0,directories=0,status=0,menubars=0,resizable=1,width=290,height=200');
+	$(endif)
+	location.href = '$(link-redirect)';
+    }
+</script>
+<audio autoplay>
+      <source src="dong.mp3">
+</audio>
+</body>
+</html>

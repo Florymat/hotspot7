@@ -1,0 +1,202 @@
+.circle{
+  background-color:#d5d5d5;
+  height: 12px;
+  width: 12px;
+  border-radius: 50%;
+  position: relative;
+  margin: auto;
+  left:0;
+  right: 0;
+  bottom: 100%;
+  -webkit-animation: colorchange 30s infinite; 
+  animation: glow1 5s infinite;
+}
+ @keyframes glow1{
+19%{
+  background-color:#1f8902 ;
+}
+20%{
+  background-color:#ffaa01fe ;
+}
+100%{
+  background-color:#d10909 ;
+}
+ }
+ .wifi{
+   height: 32px;
+   width: 32px;
+   border:5px solid transparent;
+   border-top: 5px solid #d5d5d5;
+   border-radius: 50%;
+   position: absolute;
+   top: -10px;
+   left: -10px;
+   -webkit-animation: colorchange 30s infinite; 
+   animation: glow2 5s infinite;
+ }
+ @keyframes glow2{
+  39%{
+    border-top-color:#d5d5d5 ;
+  }
+  40%{
+    border-top-color:#0A37DE ;
+  }
+  100%{
+    border-top-color:#09D109 ;
+  }
+   }
+ .wifi:before{
+  position: absolute;
+  content: "";
+  height: 40px;
+  width: 40px;
+  border:5px solid transparent;
+  border-top: 5px solid #d5d5d5;
+  border-radius: 50%;
+  right: -14px;
+  top: -15px;
+  -webkit-animation: colorchange 30s infinite; 
+  animation: glow3 5s infinite;
+}
+@keyframes glow3{
+  59%{
+    border-top-color:#d5d5d5 ;
+  }
+  60%{
+    border-top-color:#0A37DE ;
+  }
+  100%{
+    border-top-color:#09D109;
+  }
+   }
+.wifi:after{
+  position: absolute;
+  content: "";
+  height: 58px;
+  width: 58px;
+  border:5px solid transparent;
+  border-top: 5px solid #d5d5d5;
+  border-radius: 50%;
+  right: -23px;
+  top: -25px;
+  -webkit-animation: colorchange 30s infinite; 
+  animation: glow4 5s infinite;
+}
+@keyframes glow4{
+  79%{
+    border-top-color:#d5d5d5 ;
+  }
+  80%{
+    border-top-color:#0A37DE ;
+  }
+  100%{
+    border-top-color:#09D109 ;
+  }
+   }
+   
+
+
+.banner{
+  width: 500px;
+  height: 180px;
+  margin: auto;
+  border: 5px solid #fff ;
+  animation: banner 30s infinite linear alternate;
+  animation-direction: alternate;
+  border-radius: 8px;
+  background-size: 100% 100%;
+  margin-top: 10px;
+}
+@keyframes banner{
+  0%, 20%{
+      background-image: url('../img/wallper.png');
+      opacity: 1;
+  }
+  21%, 24%{
+      opacity: 0.5;
+  }
+  25%, 45%{
+      background-image: url('../img/banner1.png');
+      opacity: 1;
+  }
+  46%, 49%{
+      opacity: 0.5;
+  }
+  50%, 70%{
+       background-image: url('../img/banner2.png');
+      opacity: 1;
+  }
+  71%, 74%{
+      opacity: 0,5;
+  }
+  75%, 100%{
+      background-image: url('../img/banner3.png');
+  }
+}
+@media only screen and (min-width:320px) and (max-width:480px){
+  .banner{
+    width: 300px;
+    height: 180px;
+      margin-top: 10px;
+  }
+  }
+
+
+
+
+
+
+#btn-mas{
+    display: none;
+}
+.contain{
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+}
+.redes a, .btn-mas label{
+    display: block;
+    text-decoration: none;
+    background: #cc2b2b;
+    color: #fff;
+    width: 55px;
+    height: 55px;
+    line-height: 55px;
+    text-align: center;
+    border-radius: 50%;
+    box-shadow: 0px 1px 10px rgba(0,0,0,0.4);
+    transition: all 500ms ease;
+}
+.redes a:hover{
+    background: #fff;
+    color: #cc2b2b;
+}
+.redes a{
+    margin-bottom: -15px;
+    opacity: 0;
+    visibility: hidden;
+}
+#btn-mas:checked~ .redes a{
+    margin-bottom: 10px;
+    opacity: 1;
+    visibility: visible;
+}
+.btn-mas label{
+    cursor: pointer;
+    background: #f44141;
+    font-size: 23px;
+}
+#btn-mas:checked ~ .btn-mas label{
+    transform: rotate(135deg);
+    font-size: 25px;
+}
+
+
+
+  .text {
+  font-size:80px;
+  font-family:helvetica;
+  font-weight:bold;
+  color:#29d0fd  ;
+  
+}

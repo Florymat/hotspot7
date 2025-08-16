@@ -1,0 +1,86 @@
+h2{
+   font-weight: 200;
+}
+p{
+    font-weight: 150;
+}
+
+.container{  
+    font-family: 'Lato', sans-serif;
+    margin: 0 auto;
+    width: 38%;
+}
+.flex{
+   display: flex; 
+   flex-wrap: wrap;
+}
+.text-center{
+    text-align: center;
+}
+.columna{
+    background: rgb(207, 135, 0);
+    color:#00c300; 
+    border: 1px solid #00c300;
+    margin: 0 auto;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 3px rgb(78, 75, 75);
+    box-sizing: border-box;
+    margin-bottom: 5px;
+}
+.rotate {
+    font-weight: bold; 
+    border-right: 4px dotted white;
+     color:#fff;
+    background-color:#00c300; 
+    -webkit-print-color-adjust: exact;
+    vertical-align: center;
+    text-align: center;
+    font-size: 20px;}.rotate span {
+    -ms-writing-mode: tb-rl;
+    -webkit-writing-mode: vertical-rl;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    white-space: nowrap;}
+    /*
+.precio{
+    font-size: 20px;
+    color: #d40000;
+}
+.btn-precio{
+    background: salmon;
+    display: block;
+    padding: 10px;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 3px;
+    margin-bottom: 10px;
+}
+.btn-precio:hover{
+    background: rgb(247, 100, 84);
+    border-radius: 100px;
+  
+}*/
+@media (max-width:1070px){
+    .columna{
+        width: 30%;
+        margin-bottom: 20px;
+    }
+
+}
+@media (max-width:600px){
+    .columna{
+        width: 50%;
+        margin-bottom: 20px;
+    }
+
+}
+@media (max-width:385px){
+    .columna{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+}
+
+
